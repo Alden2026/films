@@ -393,7 +393,7 @@ const activeDialog=()=>document.querySelector('dialog[open]');
 let sel=films[0],cat='all',libraryCat='all',visible=films,preview,paused=reduced,style='tiles',curPart=null,lastPart=null,backToPlaying=false;
 let callId=0,autoScroll=0,enterAt=0;
 const relative=p=>p.file;
-const filmUrl=(f,p)=>'#'+f.id+(p&&p.id!==f.id?'/'+p.id:'');
+const filmUrl=(f,p)=>'#'+f.id+(p?'/'+p.id:'');
 function link(f,p=null){
  const url=filmUrl(f,p);
  if(location.hash!==url)try{history.replaceState(null,'',url)}catch{}
