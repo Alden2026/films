@@ -92,7 +92,7 @@ h1 span{display:inline-block;animation:lift .75s var(--ease) both;animation-dela
 .frame[aria-current=true] span:before{content:"";display:inline-block;margin-right:7px;border:4px solid transparent;border-left:6px solid var(--verm);border-right:0}
 .frame:focus-visible{outline-offset:-4px}
 footer{padding:0 var(--key);height:var(--foot);margin-bottom:env(safe-area-inset-bottom);color:#c2c1bb;font-size:13px;letter-spacing:.065em}
-footer button{height:38px}#aboutOpen span{font-size:17px;color:#d8d5ca}
+footer button{height:38px}footer .director-link{min-height:38px;display:inline-flex;align-items:center;color:inherit;text-decoration:none}footer .director-link:hover{text-decoration:underline;text-underline-offset:4px}#aboutOpen span{font-size:17px;color:#d8d5ca}
 .tip{gap:10px;font-size:12px;letter-spacing:.13em;color:#a6a39b}.tip i{height:18px;width:11px;border-radius:8px;border:1px solid #b0aba3;position:relative}.tip i:after{content:"";position:absolute;top:3px;left:4px;height:5px;width:1px;background:#e4e1da}
 #previewToggle svg{width:16px}
 dialog{border:0;padding:0;margin:0;background:#10100f;color:var(--ivory);max-width:none;max-height:none;overflow:auto;overscroll-behavior:contain}
@@ -335,6 +335,7 @@ header nav button{color:#e4e1ddce}
     <footer>
       <button id="aboutOpen">关于导演 <span>↗</span></button>
       <div class="tip"><i></i><span id="tipText">滚动胶片 · 点击选片</span></div>
+      <a class="director-link" href="./director/">导演首页 ↗</a>
       <button id="previewToggle" aria-label="暂停预览"><svg><use href="#stop"/></svg><span>暂停预览</span></button>
     </footer>
   </div>
@@ -372,6 +373,7 @@ header nav button{color:#e4e1ddce}
  <div class="toprow"><small>DIRECTOR</small><button class="circle dismiss" aria-label="关闭关于导演"><svg><use href="#x"/></svg></button></div>
  <h2>执剑人海</h2>
  <p>导演 · AIGC 影像创作</p>
+ <p><a href="./director/">第一次来，先看三部代表作 ↗</a></p>
  <p class="statement">一部《崖山飞渡》，让无人机飞进七百多年前的海战。一部《借一岁》，把故事装进一盏灯笼。</p>
  <p>这里收录了叙事短片、城市人文、品牌影像，也留下几段片场记录。</p>
  <div id="picks"></div>
